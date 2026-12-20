@@ -1,0 +1,32 @@
+{
+  "name": "reviewlens",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ReviewLens — Evidence-linked Research Paper Comparison and Literature Review Generator",
+  "workspaces": [
+    "packages/*",
+    "apps/web",
+    "apps/mobile"
+  ],
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev:web": "npm run dev --workspace=@reviewlens/web",
+    "dev:mobile": "npm run start --workspace=@reviewlens/mobile",
+    "dev:api": "cd apps/api && uv run uvicorn app.main:app --reload --port 8000",
+    "build:shared": "npm run build --workspace=@reviewlens/shared",
+    "build:web": "npm run build --workspace=@reviewlens/shared && npm run build --workspace=@reviewlens/web",
+    "typecheck": "npm run typecheck --workspace=@reviewlens/shared && npm run typecheck --workspace=@reviewlens/web && npm run typecheck --workspace=@reviewlens/mobile",
+    "lint": "npm run lint --workspace=@reviewlens/web",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,css,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,css,md}\"",
+    "test:api": "cd apps/api && uv run pytest",
+    "lint:api": "cd apps/api && uv run ruff check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.5.3",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules
+.next
+dist
+.expo
+apps/api/.venv
+package-lock.json
+*.md

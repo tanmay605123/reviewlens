@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "ReviewLens",
+    "slug": "reviewlens",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "reviewlens",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.reviewlens.mobile"
+    },
+    "android": {
+      "package": "app.reviewlens.mobile"
+    },
+    "plugins": ["expo-router"]
+  }
+}
