@@ -1,6 +1,0 @@
-{
-  "framework": "nextjs",
-  "installCommand": "cd ../.. && npm install",
-  "buildCommand": "cd ../.. && npm run build:shared && npm run build --workspace=@reviewlens/web",
-  "outputDirectory": ".next"
-}
